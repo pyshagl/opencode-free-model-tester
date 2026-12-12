@@ -2,7 +2,13 @@
 
 [English](README.md) | [Русский](README.ru.md)
 
-**A cross-platform command-line smoke tester for free-named AI models exposed through OpenCode.** One codebase, launchers for Windows, macOS, and Linux, and CSV/JSON reports. It uses your existing OpenCode provider connections, without asking for or storing API keys.
+**Find out which free-labeled models actually respond in your OpenCode setup.** Run a short check to see whether the requested model answered, a quota blocked it, or the response couldn’t be attributed to the requested model.
+
+[**Download for Windows, macOS and Linux**](https://github.com/pyshagl/opencode-free-model-tester/releases/latest) · [Quick start](#quick-start)
+
+![Three check results: verified response, response with unverified model identity, and quota limit](docs/images/example-report-en.png)
+
+_Captured from the offline OpenCode fixture. This shows the report format, not a current model availability list._
 
 > **Safety first:** The default command **only lists candidates**. Actual API requests require `--run` plus a `YES` confirmation. Free-looking names **do not guarantee** zero charges or remaining quota. Check your provider's prices, billing settings, and terms before testing.
 
@@ -20,7 +26,7 @@
 **Requirements:** Windows 10/11, macOS, or Linux; Node.js **20+**; **OpenCode CLI** installed and authenticated with your own providers. Having only the Desktop app does not necessarily put `opencode` on your terminal PATH.
 
 1. Get [Node.js](https://nodejs.org/) and the [official OpenCode CLI](https://opencode.ai/docs/cli/commands). Check `node --version` and `opencode models`.
-2. Download and extract this repository (GitHub **Code → Download ZIP**), or clone it.
+2. Get the archive for your system from the [latest release](https://github.com/pyshagl/opencode-free-model-tester/releases/latest) and extract it, or clone this repository.
 3. Preview without contacting model APIs:
 
    ```sh
